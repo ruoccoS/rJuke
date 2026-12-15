@@ -2,6 +2,11 @@
 
 All notable changes to rJuke are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## [1.0.1] - 2026-12-15
+
+### Fixed
+- **Android 8.x**: the app stayed on a white screen on devices with an older Android System WebView ([#1](https://github.com/ruoccoS/rJuke/issues/1)). The interface is now built for older WebViews too (WebView 60 and later), with small fallbacks for styles they don't support. Tested on an Android 8.1 emulator.
+
 ## [1.0.0] - 2026-11-10
 
 The first public release of rJuke, for Android (phone, tablet, Android TV, Android Auto) and Windows.

@@ -414,3 +414,17 @@ body.scrolled .app::before { opacity: 1; }
 .dev-icons { grid-template-columns: repeat(4, 1fr); gap: 7px; }
 .dev-ic { padding: 11px 2px 9px; }
 .dev-ic span { font-size: 11px; }
+
+/* Older System WebViews (Android 8 without updates) don't know color-mix(), max(), env() or aspect-ratio */
+@supports not (top: max(1px, 2px)) {
+  :root { --sat: var(--safe-area-inset-top, 0px); --sab: var(--safe-area-inset-bottom, 0px); }
+}
+@supports not (aspect-ratio: 1) {
+  .art::before { content: ''; float: left; padding-top: 100%; }
+  .art > img, .art > .ph, .art > .mosaic { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+}
+@supports not (color: color-mix(in srgb, red 50%, blue)) {
+  .m-search, .sheet { background: var(--bg); }
+  .dock::before { background: linear-gradient(to bottom, transparent, var(--bg) 34%); }
+  .tabs .nav-ind, .tabs .nav-item.active { background: var(--accent-soft) !important; box-shadow: none; }
+}

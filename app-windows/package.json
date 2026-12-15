@@ -1,6 +1,6 @@
 {
   "name": "rjuke",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "rJuke — player musicale offline",
   "main": "main.js",
   "scripts": {
